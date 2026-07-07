@@ -1,0 +1,24 @@
+{
+	"Targets": [
+		{
+			"Name": "WwiseDemoGame",
+			"Path": "..\\Source\\WwiseDemoGame.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "WwiseDemoGameClient",
+			"Path": "..\\Source\\WwiseDemoGameClient.Target.cs",
+			"Type": "Client"
+		},
+		{
+			"Name": "WwiseDemoGameEditor",
+			"Path": "..\\Source\\WwiseDemoGameEditor.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "WwiseDemoGameServer",
+			"Path": "..\\Source\\WwiseDemoGameServer.Target.cs",
+			"Type": "Server"
+		}
+	]
+}

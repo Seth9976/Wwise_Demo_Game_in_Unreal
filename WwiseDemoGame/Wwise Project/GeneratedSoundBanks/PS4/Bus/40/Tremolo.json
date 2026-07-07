@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "PS4",
+  "BasePlatform": "PS4",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "4056223263",
+    "Type": "Bus",
+    "GUID": "{1BAB1064-9738-431C-9A25-293E0BC0888D}",
+    "Language": "SFX",
+    "Hash": "{A708DAEA-C7A9-B299-3F5E-E347F86560DB}",
+    "ObjectPath": "Tremolo",
+    "ShortName": "Tremolo",
+    "Path": "Bus/40/Tremolo.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "1008723532",
+       "Name": "Rhythmic_Talk (Define custom)",
+       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Tremolo\\[Effect Slot [0]: (Tremolo)]\\Rhythmic_Talk (Define custom)",
+       "GUID": "{9AA194DD-6AC1-41FC-B2F2-49B8FFF0424B}",
+       "LibName": "Wwise Tremolo",
+       "LibId": "8585219"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "4056223263",
+      "Name": "Tremolo",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Tremolo",
+      "GUID": "{1BAB1064-9738-431C-9A25-293E0BC0888D}",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "1008723532"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{2E92BE51-902C-768C-C4D8-BC892BBA92E6}"
+ }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{BD9C8A4D-E643-463E-A081-DF201A322ABE}" SchemaVersion="133">
+	<Effects>
+		<WorkUnit Name="AkIntegrationTests" ID="{BD9C8A4D-E643-463E-A081-DF201A322ABE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="TestVolumeMeter" ID="{40FB4390-4383-4139-AC02-6F3CD3DE8DD5}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<PropertyList>
+						<Property Name="Hold" Type="Real32" Value="10"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="GameParameter">
+							<ObjectRef Name="TestCurrentVolume" ID="{E6D6D775-B3F3-4D3E-AE1A-4746BBFBB40D}" WorkUnitID="{C6C33AF1-B6AA-425C-B847-2649EB4515C1}"/>
+						</Reference>
+					</ReferenceList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

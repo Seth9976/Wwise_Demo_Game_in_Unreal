@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "187046019",
+    "Type": "Bus",
+    "GUID": "{9BF4EB38-0C67-4347-8DB8-926791DD6ED3}",
+    "Language": "SFX",
+    "Hash": "{0D0419CD-5FBF-31F7-81D4-B8D3C235679B}",
+    "ObjectPath": "LargeRoom",
+    "ShortName": "LargeRoom",
+    "Path": "Bus/18/LargeRoom.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "1958819083",
+       "Name": "SpatialAudio_Room_Medium",
+       "ObjectPath": "\\Effects\\Default Work Unit\\SpatialAudio_Room_Medium",
+       "GUID": "{05B23C85-8D32-420B-B481-1199CA275683}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "187046019",
+      "Name": "LargeRoom",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\LargeRoom",
+      "GUID": "{9BF4EB38-0C67-4347-8DB8-926791DD6ED3}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1958819083"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{677BE69D-03B9-2426-BC84-1CFD4ECCA7C9}"
+ }
+}

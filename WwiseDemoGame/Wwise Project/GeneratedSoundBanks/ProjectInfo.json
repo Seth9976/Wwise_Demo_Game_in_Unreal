@@ -1,0 +1,111 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "WwiseDemoGame",
+   "GUID": "{F267EFB3-7242-487B-A715-85639DE7E4F1}",
+   "Generator": "2025.1.8.9170"
+  },
+  "CacheRoot": "../.cache",
+  "Platforms": [
+   {
+    "Name": "Android",
+    "GUID": "{A2D401DE-B8B6-4FEB-8142-137C34D507CB}",
+    "BasePlatform": "Android",
+    "BasePlatformGUID": "{A2D401DE-B8B6-4FEB-8142-137C34D507CA}",
+    "Path": "Android"
+   },
+   {
+    "Name": "iOS",
+    "GUID": "{7CC0D198-A107-4127-806F-AB305E44D9BA}",
+    "BasePlatform": "iOS",
+    "BasePlatformGUID": "{ECE03DB4-F948-462D-B2BB-A9173012B1F8}",
+    "Path": "iOS"
+   },
+   {
+    "Name": "Linux",
+    "GUID": "{BD0BDF13-3125-454F-8BFD-319537169F82}",
+    "BasePlatform": "Linux",
+    "BasePlatformGUID": "{BD0BDF13-3125-454F-8BFD-319537169F81}",
+    "Path": "Linux"
+   },
+   {
+    "Name": "Mac",
+    "GUID": "{02DC7702-6E7B-4AE4-BAE4-64D2B1057150}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "Mac"
+   },
+   {
+    "Name": "PS4",
+    "GUID": "{3AF9B9B6-6EF1-47E9-B5FE-E30C9E602C78}",
+    "BasePlatform": "PS4",
+    "BasePlatformGUID": "{3AF9B9B6-6EF1-47E9-B5FE-E30C9E602C77}",
+    "Path": "PS4"
+   },
+   {
+    "Name": "PS5",
+    "GUID": "{8AA4C8FA-1359-4987-839C-5D6E9DD9C54D}",
+    "BasePlatform": "PS5",
+    "BasePlatformGUID": "{662A5E67-9D35-48DA-B6A8-B77C7F1D84E0}",
+    "Path": "PS5"
+   },
+   {
+    "Name": "Switch",
+    "GUID": "{28A989E5-3495-4CCC-B983-8A1CF8678A81}",
+    "BasePlatform": "Switch",
+    "BasePlatformGUID": "{874F26D2-416D-4698-BFB6-3427CAFCFF9C}",
+    "Path": "Switch"
+   },
+   {
+    "Name": "Switch2",
+    "GUID": "{5702CE1E-6830-47EC-80EE-FA03B7339C24}",
+    "BasePlatform": "Switch2",
+    "BasePlatformGUID": "{A3DCE7A2-53E3-4347-9363-584D63B85ADF}",
+    "Path": "Switch2"
+   },
+   {
+    "Name": "tvOS",
+    "GUID": "{20AE09C9-040B-49C2-AB43-242EAECC2ED0}",
+    "BasePlatform": "iOS",
+    "BasePlatformGUID": "{ECE03DB4-F948-462D-B2BB-A9173012B1F8}",
+    "Path": "tvOS"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EC}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "Windows"
+   },
+   {
+    "Name": "XboxOneGDK",
+    "GUID": "{B131584B-9961-4BB5-9C58-A3E9ABFFBBF7}",
+    "BasePlatform": "XboxOne",
+    "BasePlatformGUID": "{B131584B-9961-4BB5-9C58-A3E9ABFFBBF6}",
+    "Path": "XboxOneGDK"
+   },
+   {
+    "Name": "XboxSeriesX",
+    "GUID": "{45A3EADA-793D-4E70-A0F1-D51473A8F352}",
+    "BasePlatform": "XboxSeriesX",
+    "BasePlatformGUID": "{26352FC0-7716-4F97-8DAF-3665EC2BB501}",
+    "Path": "XboxSeriesX"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{15508E7D-8FFD-47C0-959D-A576D1BDD1B4}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   },
+   {
+    "Name": "French(France)",
+    "Id": "323458483",
+    "GUID": "{7F8A24DD-4DB2-4F3C-AAF3-8015405B8652}"
+   }
+  ],
+  "FileHash": "{0FFEDAEE-A9B7-3E99-B261-22EE91415472}"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1730369216",
+    "Type": "Event",
+    "GUID": "{7982C17E-7EBF-4DB1-9CFB-B221A1526EFE}",
+    "Language": "SFX",
+    "Hash": "{ABA5B9D5-7DA9-4F73-B926-B6FA62D28F60}",
+    "ObjectPath": "Fire_Weapon",
+    "ShortName": "Fire_Weapon",
+    "Path": "Event/17/Fire_Weapon.bnk",
+    "Media": [
+     {
+      "Id": "903830747",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Shotgun_Fire_01.wav",
+      "Path": "Media/90/903830747.wem",
+      "CachePath": "B3/{B39C3516-0AE3-B0E1-0389-702A29F4410F}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1730369216",
+      "Name": "Fire_Weapon",
+      "ObjectPath": "\\Events\\Default Work Unit\\Fire_Weapon",
+      "GUID": "{7982C17E-7EBF-4DB1-9CFB-B221A1526EFE}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.3388333",
+      "DurationMax": "1.3388333",
+      "MediaRefs": [
+       {
+        "Id": "903830747"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{3F067DFF-E58B-0B25-D842-6D39C024068F}"
+ }
+}

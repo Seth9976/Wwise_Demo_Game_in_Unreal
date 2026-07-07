@@ -1,0 +1,107 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2869718074",
+    "Type": "Event",
+    "GUID": "{79872E0F-9FC5-4CF3-BD60-9F7CF2B96495}",
+    "Language": "SFX",
+    "Hash": "{3BF5C8AD-BDB0-421B-9312-6B922E1BD80F}",
+    "ObjectPath": "Play_Tone",
+    "ShortName": "Play_Tone",
+    "Path": "Event/28/Play_Tone.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "268090051",
+       "Name": "Wwise Tone Generator",
+       "ObjectPath": "\\Containers\\SwitchDemo\\Tones\\High_frequency\\Wwise Tone Generator",
+       "GUID": "{C76C9322-A754-44F7-B9F4-1498319223AB}",
+       "LibName": "Wwise Tone Generator",
+       "LibId": "6684674"
+      },
+      {
+       "Id": "584534406",
+       "Name": "Wwise Tone Generator",
+       "ObjectPath": "\\Containers\\SwitchDemo\\Tones\\Low_frequency\\Wwise Tone Generator",
+       "GUID": "{4DC81D6E-E156-4C1B-965C-F9268FCF5AB9}",
+       "LibName": "Wwise Tone Generator",
+       "LibId": "6684674"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "2869718074",
+      "Name": "Play_Tone",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Tone",
+      "GUID": "{79872E0F-9FC5-4CF3-BD60-9F7CF2B96495}",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "858531997",
+         "Id": "545371365",
+         "GUID": "{7690228D-2131-4E18-BF05-6B16F5105B92}",
+         "Default": "true"
+        },
+        "PluginRefs": {
+         "Custom": [
+          {
+           "Id": "584534406"
+          }
+         ]
+        }
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "858531997",
+         "Id": "3550808449",
+         "GUID": "{8804A8FD-746F-4F88-A8B8-C1E2E9F3AB8F}"
+        },
+        "PluginRefs": {
+         "Custom": [
+          {
+           "Id": "268090051"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "858531997",
+      "Name": "Frequency",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Frequency",
+      "GUID": "{EEBAA75B-9E94-4EAF-A9DD-4F38ED4D5C8D}",
+      "Switches": [
+       {
+        "Id": "545371365",
+        "Name": "Low",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Frequency\\Low",
+        "GUID": "{7690228D-2131-4E18-BF05-6B16F5105B92}"
+       },
+       {
+        "Id": "3550808449",
+        "Name": "High",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Frequency\\High",
+        "GUID": "{8804A8FD-746F-4F88-A8B8-C1E2E9F3AB8F}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{6C4C71CF-10FF-AA16-EB06-1BDD45E739EF}"
+ }
+}

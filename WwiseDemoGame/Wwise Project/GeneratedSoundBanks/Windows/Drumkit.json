@@ -1,0 +1,145 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3748316847",
+    "Type": "User",
+    "GUID": "{0DE82E49-5975-4AA5-BA5F-100FE9A1D792}",
+    "Language": "SFX",
+    "Hash": "{55A52389-A606-002F-0446-CA4E4A2093BD}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Drumkit",
+    "ShortName": "Drumkit",
+    "Path": "Drumkit.bnk",
+    "Media": [
+     {
+      "Id": "739713317",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Snare 007 - Funk Noise - TRI.wav",
+      "CachePath": "AA/{AA2C09D8-8036-3781-6A04-D54E353FACD0}.wem"
+     },
+     {
+      "Id": "768456968",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Kick 034 Mega Press.wav",
+      "CachePath": "C8/{C8AA584D-1681-C0E3-05D0-27B12F0A605A}.wem"
+     },
+     {
+      "Id": "1063320297",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "HiHat 004 - Pedals - TRI.wav",
+      "CachePath": "86/{86156D90-9C0E-E978-0878-6E8D870B1E46}.wem"
+     }
+    ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "209076363",
+       "Name": "Wwise Tone Generator",
+       "ObjectPath": "\\Containers\\MatineeDemo\\Drum Kit\\Snare\\Closed Hi-Hat\\Wwise Tone Generator",
+       "GUID": "{A67DE1BC-E4BD-44FA-8BC5-ABDB9249BFCA}",
+       "LibName": "Wwise Tone Generator",
+       "LibId": "6684674"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "995648151",
+      "Name": "Closed_Hi_Hat",
+      "ObjectPath": "\\Events\\Default Work Unit\\Closed_Hi_Hat",
+      "GUID": "{B850BFF9-263E-4426-9E53-0365DC5C977E}",
+      "MaxAttenuation": "1500",
+      "DurationType": "OneShot",
+      "DurationMin": "0.14648525",
+      "DurationMax": "0.14648525",
+      "MediaRefs": [
+       {
+        "Id": "1063320297"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "348963605",
+        "Name": "Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reverb",
+        "GUID": "{6F049A6E-9C36-4EC1-8DE9-C51380CD6E46}"
+       }
+      ]
+     },
+     {
+      "Id": "2181839183",
+      "Name": "Kick",
+      "ObjectPath": "\\Events\\Default Work Unit\\Kick",
+      "GUID": "{CC60D155-BAB8-4286-86A0-6A7D685E6775}",
+      "MaxAttenuation": "1500",
+      "DurationType": "OneShot",
+      "DurationMin": "0.23634921",
+      "DurationMax": "0.23634921",
+      "MediaRefs": [
+       {
+        "Id": "768456968"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "348963605",
+        "Name": "Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reverb",
+        "GUID": "{6F049A6E-9C36-4EC1-8DE9-C51380CD6E46}"
+       }
+      ]
+     },
+     {
+      "Id": "3607016552",
+      "Name": "Snare",
+      "ObjectPath": "\\Events\\Default Work Unit\\Snare",
+      "GUID": "{5324F682-D3DD-4796-BFEC-AC748FD1E843}",
+      "MaxAttenuation": "1500",
+      "DurationType": "OneShot",
+      "DurationMin": "0.21428572",
+      "DurationMax": "0.21428572",
+      "MediaRefs": [
+       {
+        "Id": "739713317"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "209076363"
+        }
+       ]
+      },
+      "AuxBusRefs": [
+       {
+        "Id": "348963605",
+        "Name": "Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reverb",
+        "GUID": "{6F049A6E-9C36-4EC1-8DE9-C51380CD6E46}"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "764238081",
+      "Name": "DrumKitModulation",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\DrumKitModulation",
+      "GUID": "{D8D07A44-750C-43F3-BEE4-7C5B0EB9B539}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{27265E81-632D-9CF3-C2AF-779568C69BF0}"
+ }
+}

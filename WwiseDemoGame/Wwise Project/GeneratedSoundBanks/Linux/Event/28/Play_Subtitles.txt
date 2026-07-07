@@ -1,0 +1,9 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2876755761	Play_Subtitles			\Default Work Unit\Play_Subtitles	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	359639140	Marker_Test_001	.cache\DB\{DBD17D84-4F11-E329-0F93-60F8F72FEC95}.wem		\Containers\SubtitleDemo\Marker_Test_001		19648
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	359639140	Marker_Test_001	.cache\DB\{DBD17D84-4F11-E329-0F93-60F8F72FEC95}.wem	359639140.wem	\Containers\SubtitleDemo\Marker_Test_001	
+

@@ -1,0 +1,88 @@
+{
+ "PluginInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "PluginLibs": [
+   {
+    "LibName": "Wwise Tone Generator",
+    "LibId": "6684674",
+    "Type": "Source",
+    "DLL": "AkToneGen",
+    "StaticLib": "AkToneSource"
+   },
+   {
+    "LibName": "Wwise RoomVerb",
+    "LibId": "7733251",
+    "Type": "Effect",
+    "DLL": "AkRoomVerb",
+    "StaticLib": "AkRoomVerbFX"
+   },
+   {
+    "LibName": "Wwise Meter",
+    "LibId": "8454147",
+    "Type": "Effect",
+    "DLL": "AkMeter",
+    "StaticLib": "AkMeterFX"
+   },
+   {
+    "LibName": "Wwise Tremolo",
+    "LibId": "8585219",
+    "Type": "Effect",
+    "DLL": "AkTremolo",
+    "StaticLib": "AkTremoloFX"
+   },
+   {
+    "LibName": "Wwise Synth One",
+    "LibId": "9699330",
+    "Type": "Source",
+    "DLL": "AkSynthOne",
+    "StaticLib": "AkSynthOneSource"
+   },
+   {
+    "LibName": "Wwise Reflect",
+    "LibId": "11206659",
+    "Type": "Effect",
+    "DLL": "AkReflect",
+    "StaticLib": "AkReflectFX"
+   },
+   {
+    "LibName": "System",
+    "LibId": "11403271",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "Communication",
+    "LibId": "11534343",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "Controller Headphones",
+    "LibId": "11599879",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "Controller Speaker",
+    "LibId": "11730951",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "Auxiliary",
+    "LibId": "11796487",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "No Output",
+    "LibId": "11862023",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "Wwise Audio Input",
+    "LibId": "13107202",
+    "Type": "Source",
+    "DLL": "AkAudioInput",
+    "StaticLib": "AkAudioInputSource"
+   }
+  ],
+  "FileHash": "{0E7A6613-1B88-B88D-7450-14A2DB358C8F}"
+ }
+}

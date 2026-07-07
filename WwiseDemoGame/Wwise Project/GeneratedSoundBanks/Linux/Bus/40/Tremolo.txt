@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	4056223263	Tremolo			\Default Work Unit\Main Audio Bus\Tremolo	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1008723532	Rhythmic_Talk (Define custom)	Wwise Tremolo			
+

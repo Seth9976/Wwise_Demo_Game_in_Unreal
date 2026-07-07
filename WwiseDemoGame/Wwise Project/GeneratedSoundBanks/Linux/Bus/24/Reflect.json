@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Linux",
+  "BasePlatform": "Linux",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "243379636",
+    "Type": "Bus",
+    "GUID": "{708C66AF-E74A-4237-9D06-364F73EE9484}",
+    "Language": "SFX",
+    "Hash": "{F8F27913-5231-C876-DE78-39AB0FA31A69}",
+    "ObjectPath": "Reflect",
+    "ShortName": "Reflect",
+    "Path": "Bus/24/Reflect.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "1040677592",
+       "Name": "Wwise_Reflect_(Custom)",
+       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reflect\\[Effect Slot [0]: (Reflect)]\\Wwise_Reflect_(Custom)",
+       "GUID": "{38282B40-3960-42BD-8677-32AC250FF25E}",
+       "LibName": "Wwise Reflect",
+       "LibId": "11206659"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "243379636",
+      "Name": "Reflect",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reflect",
+      "GUID": "{708C66AF-E74A-4237-9D06-364F73EE9484}",
+      "MaxAttenuation": "5000",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "1040677592"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{87613DE0-E4D4-0761-CBA2-5603DC6BF068}"
+ }
+}

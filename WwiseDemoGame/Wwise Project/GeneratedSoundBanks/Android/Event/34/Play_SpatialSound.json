@@ -1,0 +1,57 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3442677895",
+    "Type": "Event",
+    "GUID": "{80E89971-CC6B-4A92-8262-F36BC2BEA85D}",
+    "Language": "SFX",
+    "Hash": "{149D4E8D-89D4-28A8-7386-3DC11F7EF000}",
+    "ObjectPath": "Play_SpatialSound",
+    "ShortName": "Play_SpatialSound",
+    "Path": "Event/34/Play_SpatialSound.bnk",
+    "Media": [
+     {
+      "Id": "830437427",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Discussion.wav",
+      "Path": "Media/83/830437427.wem",
+      "CachePath": "68/{68153E84-EC1A-E694-8D9E-A9417304FB61}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3442677895",
+      "Name": "Play_SpatialSound",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SpatialSound",
+      "GUID": "{80E89971-CC6B-4A92-8262-F36BC2BEA85D}",
+      "MaxAttenuation": "5000",
+      "DurationType": "OneShot",
+      "DurationMin": "905.9827",
+      "DurationMax": "905.9827",
+      "MediaRefs": [
+       {
+        "Id": "830437427"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "243379636",
+        "Name": "Reflect",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reflect",
+        "GUID": "{708C66AF-E74A-4237-9D06-364F73EE9484}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{5582C7EE-CB85-8B9C-F4B1-4084D1F6A223}"
+ }
+}

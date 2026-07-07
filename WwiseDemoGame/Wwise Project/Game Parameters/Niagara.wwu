@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{77B599FB-8228-4EFD-86AD-2F9F3DFFCAB9}" SchemaVersion="133" RootDocumentID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}" ParentDocumentID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}">
+	<GameParameters>
+		<WorkUnit Name="Niagara" ID="{77B599FB-8228-4EFD-86AD-2F9F3DFFCAB9}" OwnerID="{50837995-3675-4723-94E5-F3EA4E82D88B}" PersistMode="Nested">
+			<ChildrenList>
+				<GameParameter Name="NiagaraParticleAge" ID="{F9EA2348-9972-4F81-BAFA-8CF44CCD21F0}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

@@ -1,0 +1,8 @@
+Event	ID	Name			Wwise Object Path	Notes
+	4222908775	Play_ExternalSource_NumericSequence			\Default Work Unit\Play_ExternalSource_NumericSequence	
+
+External Source	ID	Name			Wwise Object Path	Notes
+	678209053	Two			\ExternalSourceDemo\ExternalSource_NumericSequence\Two\Two	
+	912956111	Three			\ExternalSourceDemo\ExternalSource_NumericSequence\Three\Three	
+	1064933119	One			\ExternalSourceDemo\ExternalSource_NumericSequence\One\One	
+

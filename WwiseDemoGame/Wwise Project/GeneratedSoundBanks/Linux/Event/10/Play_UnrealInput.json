@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Linux",
+  "BasePlatform": "Linux",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1097516577",
+    "Type": "Event",
+    "GUID": "{E677F52B-1679-4A3D-811D-C368D524B3AF}",
+    "Language": "SFX",
+    "Hash": "{52AE8C4D-8F83-A406-69A3-353CD02DD82D}",
+    "ObjectPath": "Play_UnrealInput",
+    "ShortName": "Play_UnrealInput",
+    "Path": "Event/10/Play_UnrealInput.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "923928860",
+       "Name": "Audio Input",
+       "ObjectPath": "\\Containers\\Default Work Unit\\UnrealInput\\Audio Input",
+       "GUID": "{81350B68-C7AE-4C17-9EFC-4B596903647D}",
+       "LibName": "Wwise Audio Input",
+       "LibId": "13107202"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "1097516577",
+      "Name": "Play_UnrealInput",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_UnrealInput",
+      "GUID": "{E677F52B-1679-4A3D-811D-C368D524B3AF}",
+      "DurationType": "Unknown",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "923928860"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{16D88FD7-A6BC-000E-7DDA-1B2D51964B49}"
+ }
+}

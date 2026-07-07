@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B24D726D-9B91-4644-8115-7E04B0EB1834}" SchemaVersion="133">
+	<Containers>
+		<WorkUnit Name="Voices" ID="{B24D726D-9B91-4644-8115-7E04B0EB1834}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="SampleLocalizedVoice" ID="{7F216771-DF54-40BB-BD58-E7E08CA010B2}" ShortID="510426270">
+					<PropertyList>
+						<Property Name="HdrEnvelopeSensitivity" Type="Real64" Value="20"/>
+						<Property Name="IsVoice" Type="bool" Value="True"/>
+						<Property Name="IsZeroLatency" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+						<Property Name="PreFetchLength" Type="int16">
+							<ValueList>
+								<Value>150</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5F6E5531-2B92-41CC-924F-077AFCFD1453}"/>
+						</Reference>
+						<Reference Name="OutputBus" CompanyID="4095" PluginID="65535" PluginType="15">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{68F9BA48-B3E0-474F-8C7B-FE41FFC0978B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Hello" ID="{C7F805F3-61FA-4F76-83A8-0435359D9550}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="-0.001"/>
+								<Property Name="LoopEnd" Type="Real64" Value="-0.001"/>
+								<Property Name="TrimBegin" Type="Real64" Value="-0.001"/>
+								<Property Name="TrimEnd" Type="Real64" Value="-0.001"/>
+							</PropertyList>
+							<Language>English(US)</Language>
+							<AudioFile>Hello.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="274591330"/>
+							</MediaIDList>
+						</AudioFileSource>
+						<AudioFileSource Name="Hello" ID="{49283681-036C-42BB-BBD2-61B911A8D64E}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="-0.001"/>
+								<Property Name="LoopEnd" Type="Real64" Value="-0.001"/>
+								<Property Name="TrimBegin" Type="Real64" Value="-0.001"/>
+								<Property Name="TrimEnd" Type="Real64" Value="-0.001"/>
+							</PropertyList>
+							<Language>French(France)</Language>
+							<AudioFile>Hello.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1039452610"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Hello" ID="{49283681-036C-42BB-BBD2-61B911A8D64E}" Platform="Linked"/>
+						<ActiveSource Name="Hello" ID="{C7F805F3-61FA-4F76-83A8-0435359D9550}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

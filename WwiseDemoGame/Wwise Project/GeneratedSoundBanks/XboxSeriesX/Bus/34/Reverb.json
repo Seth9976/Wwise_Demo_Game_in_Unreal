@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "348963605",
+    "Type": "Bus",
+    "GUID": "{6F049A6E-9C36-4EC1-8DE9-C51380CD6E46}",
+    "Language": "SFX",
+    "Hash": "{CCD09A3D-5D75-62CF-18E0-DC71655504F5}",
+    "ObjectPath": "Reverb",
+    "ShortName": "Reverb",
+    "Path": "Bus/34/Reverb.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "676782335",
+       "Name": "Space_Garage (Custom)",
+       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reverb\\[Effect Slot [0]: (RoomVerb)]\\Space_Garage (Custom)",
+       "GUID": "{5D0049AF-0699-448C-AC0F-9137A4A9241D}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "348963605",
+      "Name": "Reverb",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Reverb",
+      "GUID": "{6F049A6E-9C36-4EC1-8DE9-C51380CD6E46}",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "676782335"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FD23280C-5EDD-BDDA-5527-2F689E196F0D}"
+ }
+}

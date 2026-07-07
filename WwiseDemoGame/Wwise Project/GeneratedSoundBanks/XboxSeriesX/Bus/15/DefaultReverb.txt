@@ -1,0 +1,11 @@
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	194404061	PreDelay			\Default Work Unit\PreDelay	
+	1299678381	Decay			\Default Work Unit\Decay	
+	2947715227	HFDamping			\Default Work Unit\HFDamping	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	1591283508	DefaultReverb			\Default Work Unit\Main Audio Bus\DefaultReverb	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1008318817	Wwise_RoomVerb_(Custom)	Wwise RoomVerb			
+

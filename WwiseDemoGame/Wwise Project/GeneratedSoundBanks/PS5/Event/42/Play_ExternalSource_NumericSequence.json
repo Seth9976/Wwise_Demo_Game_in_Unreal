@@ -1,0 +1,61 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "PS5",
+  "BasePlatform": "PS5",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "4222908775",
+    "Type": "Event",
+    "GUID": "{A9C957C2-1560-4376-BABD-603CB0B34BDF}",
+    "Language": "SFX",
+    "Hash": "{BEF541F9-3352-E3B9-F226-264B7788CD57}",
+    "ObjectPath": "Play_ExternalSource_NumericSequence",
+    "ShortName": "Play_ExternalSource_NumericSequence",
+    "Path": "Event/42/Play_ExternalSource_NumericSequence.bnk",
+    "ExternalSources": [
+     {
+      "Cookie": "1064933119",
+      "Name": "One",
+      "ObjectPath": "\\Containers\\ExternalSourceDemo\\ExternalSource_NumericSequence\\One\\One",
+      "GUID": "{7695C2FC-7D52-4962-8682-3911DDAC7D0A}"
+     },
+     {
+      "Cookie": "912956111",
+      "Name": "Three",
+      "ObjectPath": "\\Containers\\ExternalSourceDemo\\ExternalSource_NumericSequence\\Three\\Three",
+      "GUID": "{EE06CCAD-DD0F-4233-80CC-DE5303C62D22}"
+     },
+     {
+      "Cookie": "678209053",
+      "Name": "Two",
+      "ObjectPath": "\\Containers\\ExternalSourceDemo\\ExternalSource_NumericSequence\\Two\\Two",
+      "GUID": "{EA66984B-15C3-41F1-A7C8-5F6F974CDEAD}"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "4222908775",
+      "Name": "Play_ExternalSource_NumericSequence",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_ExternalSource_NumericSequence",
+      "GUID": "{A9C957C2-1560-4376-BABD-603CB0B34BDF}",
+      "DurationType": "Unknown",
+      "ExternalSourceRefs": [
+       {
+        "Cookie": "678209053"
+       },
+       {
+        "Cookie": "912956111"
+       },
+       {
+        "Cookie": "1064933119"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{5FC06342-340D-71C3-E456-905F181DF1A0}"
+ }
+}

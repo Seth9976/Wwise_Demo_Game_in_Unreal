@@ -1,0 +1,57 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "PS5",
+  "BasePlatform": "PS5",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "411583581",
+    "Type": "Event",
+    "GUID": "{360FCB58-1AE7-4D5B-930B-6E400EF402A7}",
+    "Language": "SFX",
+    "Hash": "{268614AB-998A-FD09-153D-59C44B7C709B}",
+    "ObjectPath": "Play_NiagaraSynth",
+    "ShortName": "Play_NiagaraSynth",
+    "Path": "Event/41/Play_NiagaraSynth.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "64537207",
+       "Name": "Synth One",
+       "ObjectPath": "\\Containers\\Default Work Unit\\Niagara\\Niagara_Synth\\Synth One",
+       "GUID": "{AF3D0571-E8DA-4B1D-864E-36E8FDA0B19B}",
+       "LibName": "Wwise Synth One",
+       "LibId": "9699330"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "411583581",
+      "Name": "Play_NiagaraSynth",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_NiagaraSynth",
+      "GUID": "{360FCB58-1AE7-4D5B-930B-6E400EF402A7}",
+      "DurationType": "Unknown",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "64537207"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "4254566963",
+      "Name": "NiagaraParticleAge",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\RTPC\\Niagara\\NiagaraParticleAge",
+      "GUID": "{F9EA2348-9972-4F81-BAFA-8CF44CCD21F0}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{49E8BEA4-F17F-4A6D-31C2-59AC3C84FDC1}"
+ }
+}

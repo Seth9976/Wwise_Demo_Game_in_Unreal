@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{68F9BA48-B3E0-474F-8C7B-FE41FFC0978B}" SchemaVersion="133">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{68F9BA48-B3E0-474F-8C7B-FE41FFC0978B}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<PropertyList>
+						<Property Name="CenterPercentage" Type="int32">
+							<ValueList>
+								<Value>100</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{1B52A9AD-EDA1-4EAE-9D73-FEC868B8024F}" WorkUnitID="{8AFF6B97-EF36-4C83-B2FA-674BD1779DA5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AuxBus Name="Reverb" ID="{6F049A6E-9C36-4EC1-8DE9-C51380CD6E46}">
+							<PropertyList>
+								<Property Name="CenterPercentage" Type="int32">
+									<ValueList>
+										<Value>100</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{CCC6FEC4-972F-49C5-821E-7BF791A4F084}" ShortID="537566248">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom CreatedFrom="{1AF92D84-49DD-4BBC-8F29-6C6D10082B6E}">
+													<Effect Name="Space_Garage (Custom)" ID="{5D0049AF-0699-448C-AC0F-9137A4A9241D}" ShortID="676782335" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<PropertyList>
+															<Property Name="Density" Type="Real32" Value="100"/>
+															<Property Name="Diffusion" Type="Real32" Value="45"/>
+															<Property Name="ERLevel" Type="Real32" Value="-17"/>
+															<Property Name="ERPattern" Type="int32" Value="30"/>
+															<Property Name="Filter1Freq" Type="Real32" Value="300"/>
+															<Property Name="Filter1Gain" Type="Real32" Value="4"/>
+															<Property Name="Filter2Freq" Type="Real32" Value="2480"/>
+															<Property Name="Filter2Gain" Type="Real32" Value="-24"/>
+															<Property Name="Filter3Freq" Type="Real32" Value="9290"/>
+															<Property Name="Filter3Gain" Type="Real32" Value="0.5"/>
+															<Property Name="Filter3InsertPos" Type="int32" Value="1"/>
+															<Property Name="HFDamping" Type="Real32" Value="1.4"/>
+															<Property Name="PreDelay" Type="Real32" Value="128"/>
+															<Property Name="ReverbLevel" Type="Real32" Value="-16"/>
+															<Property Name="RoomShape" Type="Real32" Value="69"/>
+															<Property Name="RoomSize" Type="Real32" Value="38"/>
+															<Property Name="StereoWidth" Type="Real32" Value="150"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="Tremolo" ID="{1BAB1064-9738-431C-9A25-293E0BC0888D}">
+							<PropertyList>
+								<Property Name="CenterPercentage" Type="int32">
+									<ValueList>
+										<Value>100</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{FDD2E42A-4353-473C-9F78-4DF2B4D5429F}" ShortID="1543404">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom CreatedFrom="{F0F27454-4BCC-4302-A61D-C324E7187DD0}">
+													<Effect Name="Rhythmic_Talk (Define custom)" ID="{9AA194DD-6AC1-41FC-B2F2-49B8FFF0424B}" ShortID="1008723532" PluginName="Wwise Tremolo" CompanyID="0" PluginID="131" PluginType="3">
+														<PropertyList>
+															<Property Name="ModFrequency" Type="Real32" Value="15"/>
+															<Property Name="ModPWM" Type="Real32" Value="15"/>
+															<Property Name="ModPhaseOffset" Type="Real32" Value="-180"/>
+															<Property Name="ModPhaseSpread" Type="Real32" Value="58"/>
+															<Property Name="ModSmoothing" Type="Real32" Value="45"/>
+															<Property Name="ModWaveform" Type="int32" Value="2"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="Reflect" ID="{708C66AF-E74A-4237-9D06-364F73EE9484}">
+							<PropertyList>
+								<Property Name="BusChannelConfig" Type="int32">
+									<ValueList>
+										<Value>16641</Value>
+									</ValueList>
+								</Property>
+								<Property Name="CenterPercentage" Type="int32">
+									<ValueList>
+										<Value>100</Value>
+									</ValueList>
+								</Property>
+								<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+								<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Wwise_Reflect_(Custom)" ID="{80562971-833A-49C6-ADAE-B21E6D7D7A8B}" WorkUnitID="{54103095-2C91-452B-A820-F1D48BCC1068}"/>
+								</Reference>
+							</ReferenceList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{EED78997-95F9-44F4-B2A1-95BF70CF588B}" ShortID="184775210">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="Wwise_Reflect_(Custom)" ID="{38282B40-3960-42BD-8677-32AC250FF25E}" ShortID="1040677592" PluginName="Wwise Reflect" CompanyID="0" PluginID="171" PluginType="3">
+														<PropertyList>
+															<Property Name="CurveUsageMask" Type="Uint32" Value="511"/>
+															<Property Name="MaterialFilteringSelect" Type="Uint32" Value="1"/>
+															<Property Name="MaxDistance" Type="Real32" Value="5000"/>
+															<Property Name="SpeedOfSound" Type="Real32" Value="34500"/>
+														</PropertyList>
+														<PluginData>
+	<ReflectData>
+		<CurveList Version="4">
+			<CurveInfo Name="Diffraction Attenuation">
+				<Curve Name="Diffraction Attenuation">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="3"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>0</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>20</XPos>
+							<YPos>0</YPos>
+							<Flags>0</Flags>
+						</Point>
+						<Point>
+							<XPos>71.11112</XPos>
+							<YPos>-4.81235</YPos>
+							<Flags>0</Flags>
+						</Point>
+						<Point>
+							<XPos>100</XPos>
+							<YPos>-200</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Diffraction DSF">
+				<Curve Name="Diffraction DSF">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="3"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>0</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>100</XPos>
+							<YPos>0</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Diffraction HPF">
+				<Curve Name="Diffraction HPF">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="5"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>20</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>100</XPos>
+							<YPos>20</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Diffraction LPF">
+				<Curve Name="Diffraction LPF">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="5"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>20000</YPos>
+							<Flags>5</Flags>
+							<SegmentShape>Log3</SegmentShape>
+						</Point>
+						<Point>
+							<XPos>8.33333333333333</XPos>
+							<YPos>1000</YPos>
+							<Flags>0</Flags>
+						</Point>
+						<Point>
+							<XPos>100</XPos>
+							<YPos>48.26071</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Distance Attenuation (Image Source vs. Listener)">
+				<Curve Name="Distance Attenuation (Image Source vs. Listener)">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="3"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>0</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>5000</XPos>
+							<YPos>-200</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Distance DSF">
+				<Curve Name="Distance DSF">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="3"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>0</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>5000</XPos>
+							<YPos>0</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Distance High-pass Filter (Image Source vs. Listener)">
+				<Curve Name="Distance High-pass Filter (Image Source vs. Listener)">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="5"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>20</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>5000</XPos>
+							<YPos>20</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Distance Low-pass Filter (Image Source vs. Listener)">
+				<Curve Name="Distance Low-pass Filter (Image Source vs. Listener)">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="5"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>20000</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>5000</XPos>
+							<YPos>20</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+			<CurveInfo Name="Distance Spread (Image Source vs. Listener)">
+				<Curve Name="Distance Spread (Image Source vs. Listener)">
+					<PropertyList>
+						<Property Name="Flags" Type="int32" Value="1"/>
+					</PropertyList>
+					<PointList>
+						<Point>
+							<XPos>0</XPos>
+							<YPos>0</YPos>
+							<Flags>5</Flags>
+						</Point>
+						<Point>
+							<XPos>5000</XPos>
+							<YPos>0</YPos>
+							<Flags>37</Flags>
+						</Point>
+					</PointList>
+				</Curve>
+			</CurveInfo>
+		</CurveList>
+	</ReflectData>
+</PluginData>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="SmallRoom" ID="{2E59DD93-305A-4768-B48F-D3193F7C6F1C}">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="CenterPercentage" Type="int32">
+									<ValueList>
+										<Value>100</Value>
+									</ValueList>
+								</Property>
+								<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+								<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{C4FE3D0D-5239-416A-9869-6603D8E44A76}" ShortID="110014897">
+										<ReferenceList>
+											<Reference Name="Effect" CompanyID="4095" PluginID="65535" PluginType="15">
+												<ObjectRef Name="SpatialAudio_Room_Small" ID="{250BDA2B-258C-4196-8208-F9ADC65C7617}" WorkUnitID="{38604C33-3AB8-47CB-879F-C235D0967A18}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="LargeRoom" ID="{9BF4EB38-0C67-4347-8DB8-926791DD6ED3}">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="CenterPercentage" Type="int32">
+									<ValueList>
+										<Value>100</Value>
+									</ValueList>
+								</Property>
+								<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+								<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{999D09B6-20A8-41D7-9E4C-5B7B594A4879}" ShortID="146761997">
+										<ReferenceList>
+											<Reference Name="Effect" CompanyID="4095" PluginID="65535" PluginType="15">
+												<ObjectRef Name="SpatialAudio_Room_Medium" ID="{05B23C85-8D32-420B-B481-1199CA275683}" WorkUnitID="{38604C33-3AB8-47CB-879F-C235D0967A18}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="DefaultReverb" ID="{DD509A41-F55B-4D8E-9D8B-F06ABD7AB4BD}">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="EnableDiffraction" Type="bool" Value="True"/>
+								<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+								<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{CFF49000-4000-4945-A120-ACAAC7AF4F3B}" ShortID="481979153">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="Wwise_RoomVerb_(Custom)" ID="{8D5491D5-2741-457F-B91A-3DD97E95EEE2}" ShortID="1008318817" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<PropertyList>
+															<Property Name="DryLevel" Type="Real32" Value="-96.3"/>
+															<Property Name="EnableEarlyReflections" Type="bool" Value="False"/>
+														</PropertyList>
+														<ObjectLists>
+															<ObjectList Name="RTPC">
+																<RTPC Name="" ID="{4AB887EF-5A08-44D7-8B98-27C3103D221A}" ShortID="863647638">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="DecayTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput" CompanyID="4095" PluginID="65535" PluginType="15">
+																			<ObjectRef Name="Decay" ID="{FEB30C2F-EAF1-4642-8827-74964E7066F7}" WorkUnitID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{0BFF4E28-47FA-4BAA-999C-EC64512D9203}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>0.19998</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>0</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>10</XPos>
+																							<YPos>10</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{7E14F790-7DB4-4697-8BAF-89B8B61CBF61}" ShortID="200620660">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="HFDamping"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput" CompanyID="4095" PluginID="65535" PluginType="15">
+																			<ObjectRef Name="HFDamping" ID="{45E27E09-93E1-453E-8DB7-4A5703C5EEF6}" WorkUnitID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{3F24ECF9-1C51-4359-9026-769F1D9F8DD9}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>-1</XPos>
+																							<YPos>0.5</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>1</YPos>
+																							<Flags>0</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>1</XPos>
+																							<YPos>10</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{C74E3F35-AB74-4955-AE75-7C7EF2091892}" ShortID="649369621">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="PreDelay"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput" CompanyID="4095" PluginID="65535" PluginType="15">
+																			<ObjectRef Name="PreDelay" ID="{BDCEC39D-FCA8-40DF-B620-A3BBDA354F92}" WorkUnitID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{A6EC7273-7A48-4253-88B7-F4B20D8C1821}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>1000</XPos>
+																							<YPos>1000</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+															</ObjectList>
+														</ObjectLists>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<EffectSlot Name="" ID="{A9F09A51-B6B3-4E07-82AA-184087324124}" ShortID="217998022">
+								<ReferenceList>
+									<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+										<ObjectRef Name="TestVolumeMeter" ID="{40FB4390-4383-4139-AC02-6F3CD3DE8DD5}" WorkUnitID="{BD9C8A4D-E643-463E-A081-DF201A322ABE}"/>
+									</Reference>
+								</ReferenceList>
+							</EffectSlot>
+						</ObjectList>
+					</ObjectLists>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

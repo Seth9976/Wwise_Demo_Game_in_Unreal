@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{38604C33-3AB8-47CB-879F-C235D0967A18}" SchemaVersion="133">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{38604C33-3AB8-47CB-879F-C235D0967A18}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="SpatialAudio_Room_Small" ID="{250BDA2B-258C-4196-8208-F9ADC65C7617}" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+					<Comment>When using RoomVerb with Spatial Audio rooms, we generatlly want to disable both early reflections (they wil be handled by Reflect) and the dry output (it is handled by the direct path)</Comment>
+					<PropertyList>
+						<Property Name="DecayTime" Type="Real32" Value="0.6"/>
+						<Property Name="Density" Type="Real32" Value="84"/>
+						<Property Name="Diffusion" Type="Real32" Value="75"/>
+						<Property Name="DryLevel" Type="Real32" Value="-96"/>
+						<Property Name="ERLevel" Type="Real32" Value="-96"/>
+						<Property Name="ERPattern" Type="int32" Value="22"/>
+						<Property Name="EnableEarlyReflections" Type="bool" Value="False"/>
+						<Property Name="Filter1Freq" Type="Real32" Value="590"/>
+						<Property Name="Filter3Freq" Type="Real32" Value="8440"/>
+						<Property Name="Filter3Gain" Type="Real32" Value="-4.5"/>
+						<Property Name="HFDamping" Type="Real32" Value="0.8"/>
+						<Property Name="PreDelay" Type="Real32" Value="2"/>
+						<Property Name="Quality" Type="int32" Value="10"/>
+						<Property Name="ReverbLevel" Type="Real32" Value="-22"/>
+						<Property Name="RoomShape" Type="Real32" Value="31"/>
+						<Property Name="RoomSize" Type="Real32" Value="15"/>
+						<Property Name="StereoWidth" Type="Real32" Value="142"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="SpatialAudio_Room_Medium" ID="{05B23C85-8D32-420B-B481-1199CA275683}" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+					<Comment>When using RoomVerb with Spatial Audio rooms, we generatlly want to disable both early reflections (they wil be handled by Reflect) and the dry output (it is handled by the direct path)</Comment>
+					<PropertyList>
+						<Property Name="DecayTime" Type="Real32" Value="1.1"/>
+						<Property Name="Density" Type="Real32" Value="100"/>
+						<Property Name="Diffusion" Type="Real32" Value="46"/>
+						<Property Name="DryLevel" Type="Real32" Value="-96"/>
+						<Property Name="ERLevel" Type="Real32" Value="-96"/>
+						<Property Name="EnableEarlyReflections" Type="bool" Value="False"/>
+						<Property Name="Filter1Freq" Type="Real32" Value="590"/>
+						<Property Name="Filter3Freq" Type="Real32" Value="8440"/>
+						<Property Name="Filter3Gain" Type="Real32" Value="-4.5"/>
+						<Property Name="HFDamping" Type="Real32" Value="4.3"/>
+						<Property Name="PreDelay" Type="Real32" Value="40"/>
+						<Property Name="Quality" Type="int32" Value="16"/>
+						<Property Name="ReverbLevel" Type="Real32" Value="-22"/>
+						<Property Name="RoomShape" Type="Real32" Value="55"/>
+						<Property Name="RoomSize" Type="Real32" Value="15"/>
+						<Property Name="StereoWidth" Type="Real32" Value="115"/>
+					</PropertyList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

@@ -1,0 +1,68 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1591283508",
+    "Type": "Bus",
+    "GUID": "{DD509A41-F55B-4D8E-9D8B-F06ABD7AB4BD}",
+    "Language": "SFX",
+    "Hash": "{3CE2F82F-9025-C315-B30A-E7AF3144366D}",
+    "ObjectPath": "DefaultReverb",
+    "ShortName": "DefaultReverb",
+    "Path": "Bus/15/DefaultReverb.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "1008318817",
+       "Name": "Wwise_RoomVerb_(Custom)",
+       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\DefaultReverb\\[Effect Slot [0]: (RoomVerb)]\\Wwise_RoomVerb_(Custom)",
+       "GUID": "{8D5491D5-2741-457F-B91A-3DD97E95EEE2}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "1591283508",
+      "Name": "DefaultReverb",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\DefaultReverb",
+      "GUID": "{DD509A41-F55B-4D8E-9D8B-F06ABD7AB4BD}",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "1008318817"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "194404061",
+      "Name": "PreDelay",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\PreDelay",
+      "GUID": "{BDCEC39D-FCA8-40DF-B620-A3BBDA354F92}"
+     },
+     {
+      "Id": "1299678381",
+      "Name": "Decay",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Decay",
+      "GUID": "{FEB30C2F-EAF1-4642-8827-74964E7066F7}"
+     },
+     {
+      "Id": "2947715227",
+      "Name": "HFDamping",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\HFDamping",
+      "GUID": "{45E27E09-93E1-453E-8DB7-4A5703C5EEF6}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{1F9ABDD1-AE96-2A19-2EAA-62DA3692E229}"
+ }
+}

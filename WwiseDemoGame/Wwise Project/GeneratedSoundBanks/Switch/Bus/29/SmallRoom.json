@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Switch",
+  "BasePlatform": "Switch",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2933838247",
+    "Type": "Bus",
+    "GUID": "{2E59DD93-305A-4768-B48F-D3193F7C6F1C}",
+    "Language": "SFX",
+    "Hash": "{D0496D24-71FC-F270-89EF-007A471C72E0}",
+    "ObjectPath": "SmallRoom",
+    "ShortName": "SmallRoom",
+    "Path": "Bus/29/SmallRoom.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "2120793899",
+       "Name": "SpatialAudio_Room_Small",
+       "ObjectPath": "\\Effects\\Default Work Unit\\SpatialAudio_Room_Small",
+       "GUID": "{250BDA2B-258C-4196-8208-F9ADC65C7617}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "2933838247",
+      "Name": "SmallRoom",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SmallRoom",
+      "GUID": "{2E59DD93-305A-4768-B48F-D3193F7C6F1C}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2120793899"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{2D18DA52-1104-1F31-DE3C-348C6EED4C01}"
+ }
+}

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6885DF83-4B3B-4019-9FD8-837DA79E8A45}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{6885DF83-4B3B-4019-9FD8-837DA79E8A45}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="AmbientNoise_Spatialized" ID="{8F020310-C571-4652-98B8-E51136BF4C90}">
+					<ChildrenList>
+						<Action Name="" ID="{2D7CB87E-C447-400F-A03C-9DA78A9837F9}" ShortID="892038935">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="AmbientNoise_Spatialized" ID="{6E1FF0AE-84E9-426A-A92E-0649046E0A9F}" WorkUnitID="{245A59A9-1BF3-427B-9CC0-555CA91CBFBC}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="VelocityLoop" ID="{3ADB6863-845F-4593-BD67-3C2B5156EA78}">
+					<ChildrenList>
+						<Action Name="" ID="{1569F9D9-2C52-4F6F-A629-CA8CDD402414}" ShortID="738326644">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="VelocityLoop" ID="{BF5ECCF0-916E-40CB-9143-B666D7D2E651}" WorkUnitID="{E8AFD3BE-0FE9-4AD6-ADC4-06A642EDB8A0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Snare" ID="{5324F682-D3DD-4796-BFEC-AC748FD1E843}">
+					<ChildrenList>
+						<Action Name="" ID="{A92EE7C9-656F-496A-9AE0-E6D50EDA430A}" ShortID="19472673">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Snare" ID="{D1487400-9EF8-4C3A-8EB8-9C49A3322F08}" WorkUnitID="{9A2621FC-EED0-4E10-97FE-28167BCEA042}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Closed_Hi_Hat" ID="{B850BFF9-263E-4426-9E53-0365DC5C977E}">
+					<ChildrenList>
+						<Action Name="" ID="{9AB0D098-F51D-46B8-B96E-DE6FFD1D7D30}" ShortID="1005496352">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Closed Hi-Hat" ID="{62FA4E4F-9B1B-4282-9C56-155872312AA4}" WorkUnitID="{9A2621FC-EED0-4E10-97FE-28167BCEA042}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Kick" ID="{CC60D155-BAB8-4286-86A0-6A7D685E6775}">
+					<ChildrenList>
+						<Action Name="" ID="{60021D8B-D2A5-40AF-BE00-6CE66AE28DB4}" ShortID="849933739">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Kick" ID="{63ED6480-BB3A-4CD1-835D-E500106767EF}" WorkUnitID="{9A2621FC-EED0-4E10-97FE-28167BCEA042}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Tone" ID="{79872E0F-9FC5-4CF3-BD60-9F7CF2B96495}">
+					<ChildrenList>
+						<Action Name="" ID="{A419BF31-78CD-450D-8101-22DE30E4AE73}" ShortID="750111439">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Tones" ID="{882E579A-BBF6-4A33-865B-7591F095FB06}" WorkUnitID="{8A62F639-10DE-490E-822F-DC52BDDF78DA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Fire_Weapon" ID="{7982C17E-7EBF-4DB1-9CFB-B221A1526EFE}">
+					<ChildrenList>
+						<Action Name="" ID="{291CBF4E-1F8C-4437-91D9-DD0B97130C1F}" ShortID="58085251">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Shotgun_Fire_01" ID="{9E1669EE-BA18-4D2C-B867-EBE56662DBF7}" WorkUnitID="{F888E2F3-991A-4E18-9309-E98F4ED53FE1}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Subtitles" ID="{DD960146-ABF9-4E79-A544-AB139DB2B649}">
+					<ChildrenList>
+						<Action Name="" ID="{036CD024-5CC7-4626-AA17-EFE493089201}" ShortID="449611595">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Marker_Test_001" ID="{86D570D7-7D54-4256-B139-D3D9F7A35C83}" WorkUnitID="{1ADD4CA6-CF5F-48DF-8C9B-381940FD57BC}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SpatialSound" ID="{80E89971-CC6B-4A92-8262-F36BC2BEA85D}">
+					<ChildrenList>
+						<Action Name="" ID="{6584E0D7-CEA3-4A74-90BE-0C506BE6C65E}" ShortID="131516801">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="SpatialSound" ID="{EE1E521A-F322-42D3-AAFC-CA9A85473A45}" WorkUnitID="{9C244FF9-BC8B-447C-B0E2-61291DDE3C40}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{C3F7DFEE-0650-452F-9CE8-0AE009955396}" ShortID="87068745">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="36"/>
+								<Property Name="SeekPercent" Type="Real64">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{00A313C7-76F0-419B-9DF3-FFC644184147}">
+												<PropertyList>
+													<Property Name="Max" Type="Real64" Value="90"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SpatialSound" ID="{EE1E521A-F322-42D3-AAFC-CA9A85473A45}" WorkUnitID="{9C244FF9-BC8B-447C-B0E2-61291DDE3C40}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_RoomTone" ID="{CB47C74E-3442-490C-9960-2E41627714CE}">
+					<ChildrenList>
+						<Action Name="" ID="{E5011B90-4BAB-4E98-ADC6-196D2EF78DCA}" ShortID="440251547">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="RoomTone" ID="{43EAE260-DBAB-4DB1-8AC6-78C08BCB46F1}" WorkUnitID="{9C244FF9-BC8B-447C-B0E2-61291DDE3C40}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SampleLocalizedVoice" ID="{A34883D1-C7BD-4A18-9D89-E4DBD9493C86}">
+					<ChildrenList>
+						<Action Name="" ID="{CBB0F40E-7F34-41B5-8C57-436774FE6BA1}" ShortID="667798231">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="SampleLocalizedVoice" ID="{7F216771-DF54-40BB-BD58-E7E08CA010B2}" WorkUnitID="{B24D726D-9B91-4644-8115-7E04B0EB1834}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Footsteps" ID="{20BCDAD0-D79C-4D8D-BF7B-93C882DFCEBA}">
+					<ChildrenList>
+						<Action Name="" ID="{5413D30B-9C8F-4F34-AB3D-DC28F2BAC10A}" ShortID="145701599">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="Footsteps" ID="{1555104F-73EF-4E83-8FE6-619EFE810389}" WorkUnitID="{8A62F639-10DE-490E-822F-DC52BDDF78DA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_ExternalSource_NumericSequence" ID="{A9C957C2-1560-4376-BABD-603CB0B34BDF}">
+					<ChildrenList>
+						<Action Name="" ID="{27066490-85F6-48BA-BAFE-155D39E1E0E4}" ShortID="503486130">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="ExternalSource_NumericSequence" ID="{EF380169-EE3C-49A1-9378-19BEA3C6713D}" WorkUnitID="{372B554D-AF27-42A1-9478-7A14C17BE890}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_UnrealInput" ID="{E677F52B-1679-4A3D-811D-C368D524B3AF}">
+					<ChildrenList>
+						<Action Name="" ID="{E1D5EF98-8F85-4470-8638-BFFA384BC7CB}" ShortID="486050118">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target" CompanyID="4095" PluginID="65535" PluginType="15">
+									<ObjectRef Name="UnrealInput" ID="{95DEC3CE-29C0-4A10-B861-B2677A851A83}" WorkUnitID="{C9BC8FBD-1456-4A39-810E-9C38F44DDFF0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_NiagaraSynth" ID="{360FCB58-1AE7-4D5B-930B-6E400EF402A7}">
+					<ChildrenList>
+						<Action Name="" ID="{DA1392C8-6A3C-42B0-B79F-593596A33601}" ShortID="13165994">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Niagara_Synth" ID="{0BBBAD27-2697-414B-B7AD-6817B3A3B475}" WorkUnitID="{C9BC8FBD-1456-4A39-810E-9C38F44DDFF0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

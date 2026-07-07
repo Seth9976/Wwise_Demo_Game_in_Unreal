@@ -1,0 +1,47 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Linux",
+  "BasePlatform": "Linux",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2748311587",
+    "Type": "Event",
+    "GUID": "{CB47C74E-3442-490C-9960-2E41627714CE}",
+    "Language": "SFX",
+    "Hash": "{7E7FEBEF-6675-410D-7E33-60142A23C441}",
+    "ObjectPath": "Play_RoomTone",
+    "ShortName": "Play_RoomTone",
+    "Path": "Event/27/Play_RoomTone.bnk",
+    "Media": [
+     {
+      "Id": "746945165",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambience_40.wav",
+      "Path": "Media/74/746945165.wem",
+      "CachePath": "23/{232CCC39-D2CD-11DD-15FC-84F0343B4994}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2748311587",
+      "Name": "Play_RoomTone",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_RoomTone",
+      "GUID": "{CB47C74E-3442-490C-9960-2E41627714CE}",
+      "MaxAttenuation": "2000",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "746945165"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{5B5CE739-E986-CD76-DBEB-9FC0F974E429}"
+ }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A580A76D-562B-4422-ADC0-4DCA9BA1FB08}" SchemaVersion="133">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{A580A76D-562B-4422-ADC0-4DCA9BA1FB08}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Drumkit" ID="{0DE82E49-5975-4AA5-BA5F-100FE9A1D792}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Kick" ID="{CC60D155-BAB8-4286-86A0-6A7D685E6775}" WorkUnitID="{6885DF83-4B3B-4019-9FD8-837DA79E8A45}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Closed_Hi_Hat" ID="{B850BFF9-263E-4426-9E53-0365DC5C977E}" WorkUnitID="{6885DF83-4B3B-4019-9FD8-837DA79E8A45}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Snare" ID="{5324F682-D3DD-4796-BFEC-AC748FD1E843}" WorkUnitID="{6885DF83-4B3B-4019-9FD8-837DA79E8A45}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

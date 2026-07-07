@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C6C33AF1-B6AA-425C-B847-2649EB4515C1}" SchemaVersion="133">
+	<GameParameters>
+		<WorkUnit Name="AkIntegrationTests" ID="{C6C33AF1-B6AA-425C-B847-2649EB4515C1}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="TestCurrentVolume" ID="{E6D6D775-B3F3-4D3E-AE1A-4746BBFBB40D}"/>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

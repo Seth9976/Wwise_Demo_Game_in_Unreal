@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1ADD4CA6-CF5F-48DF-8C9B-381940FD57BC}" SchemaVersion="133">
+	<Containers>
+		<WorkUnit Name="SubtitleDemo" ID="{1ADD4CA6-CF5F-48DF-8C9B-381940FD57BC}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="Marker_Test_001" ID="{86D570D7-7D54-4256-B139-D3D9F7A35C83}" ShortID="842578008">
+					<PropertyList>
+						<Property Name="HdrEnvelopeSensitivity" Type="Real64" Value="20"/>
+						<Property Name="IsStreamingEnabled" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+						<Property Name="IsZeroLatency" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+						<Property Name="PreFetchLength" Type="int16">
+							<ValueList>
+								<Value>200</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion" CompanyID="4095" PluginID="65535" PluginType="15">
+							<ObjectRef Name="Vorbis Auto Detect High" ID="{6F6A99BE-4FD1-49D3-89AF-54BE30CA1588}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus" CompanyID="4095" PluginID="65535" PluginType="15">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{68F9BA48-B3E0-474F-8C7B-FE41FFC0978B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Marker_Test_001" ID="{F5F7AA1D-4B28-4559-9EE7-A81A61C6C164}">
+							<Language>SFX</Language>
+							<AudioFile>Marker_Test_001.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="359639140"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Marker_Test_001" ID="{F5F7AA1D-4B28-4559-9EE7-A81A61C6C164}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

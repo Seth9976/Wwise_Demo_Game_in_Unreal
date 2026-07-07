@@ -1,0 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1097516577	Play_UnrealInput			\Default Work Unit\Play_UnrealInput	
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	923928860	Audio Input	Wwise Audio Input		\Containers\Default Work Unit\UnrealInput\Audio Input	
+

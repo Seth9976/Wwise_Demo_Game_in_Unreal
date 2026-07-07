@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxOneGDK",
+  "BasePlatform": "XboxOne",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "962417071",
+    "Type": "Event",
+    "GUID": "{A34883D1-C7BD-4A18-9D89-E4DBD9493C86}",
+    "Language": "English(US)",
+    "Hash": "{F41D5D98-F63C-FB94-EBFA-D3042A8F7B51}",
+    "ObjectPath": "Play_SampleLocalizedVoice",
+    "ShortName": "Play_SampleLocalizedVoice",
+    "Path": "Event/English(US)/96/Play_SampleLocalizedVoice.bnk",
+    "Media": [
+     {
+      "Id": "274591330",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Hello.wav",
+      "Path": "Media/English(US)/27/274591330.wem",
+      "CachePath": "37/{3716A8BE-2023-012D-0D83-963C1EA1F489}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "962417071",
+      "Name": "Play_SampleLocalizedVoice",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SampleLocalizedVoice",
+      "GUID": "{A34883D1-C7BD-4A18-9D89-E4DBD9493C86}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.1323129",
+      "DurationMax": "1.1323129",
+      "MediaRefs": [
+       {
+        "Id": "274591330"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{E675B0A2-A110-2FB7-EE8F-6641BBAE7DC0}"
+ }
+}

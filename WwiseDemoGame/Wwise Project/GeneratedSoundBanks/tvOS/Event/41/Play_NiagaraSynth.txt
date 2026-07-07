@@ -1,0 +1,12 @@
+Event	ID	Name			Wwise Object Path	Notes
+	411583581	Play_NiagaraSynth			\Default Work Unit\Play_NiagaraSynth	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	4254566963	NiagaraParticleAge			\Default Work Unit\RTPC\Niagara\NiagaraParticleAge	
+
+Modulator Envelope	ID	Name			Wwise Object Path	Notes
+	238124427	Modulator Envelope (Custom)				
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	64537207	Synth One	Wwise Synth One		\Containers\Default Work Unit\Niagara\Niagara_Synth\Synth One	
+

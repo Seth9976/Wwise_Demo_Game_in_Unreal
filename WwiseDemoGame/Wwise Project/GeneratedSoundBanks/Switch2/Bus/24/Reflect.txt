@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	243379636	Reflect			\Default Work Unit\Main Audio Bus\Reflect	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1040677592	Wwise_Reflect_(Custom)	Wwise Reflect			
+

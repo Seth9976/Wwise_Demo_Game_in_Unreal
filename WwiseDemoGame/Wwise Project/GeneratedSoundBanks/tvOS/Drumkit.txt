@@ -1,0 +1,16 @@
+Event	ID	Name			Wwise Object Path	Notes
+	995648151	Closed_Hi_Hat			\Default Work Unit\Closed_Hi_Hat	
+	2181839183	Kick			\Default Work Unit\Kick	
+	3607016552	Snare			\Default Work Unit\Snare	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	764238081	DrumKitModulation			\Default Work Unit\DrumKitModulation	
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	209076363	Wwise Tone Generator	Wwise Tone Generator		\Containers\MatineeDemo\Drum Kit\Snare\Closed Hi-Hat\Wwise Tone Generator	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	739713317	Snare	.cache\AA\{AA2C09D8-8036-3781-6A04-D54E353FACD0}.wem		\Containers\MatineeDemo\Drum Kit\Snare\Snare		37896
+	768456968	Kick	.cache\C8\{C8AA584D-1681-C0E3-05D0-27B12F0A605A}.wem		\Containers\MatineeDemo\Drum Kit\Kick		41788
+	1063320297	Closed Hi-Hat	.cache\86\{86156D90-9C0E-E978-0878-6E8D870B1E46}.wem		\Containers\MatineeDemo\Drum Kit\Closed Hi-Hat		25936
+

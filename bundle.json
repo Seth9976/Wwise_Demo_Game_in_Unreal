@@ -1,0 +1,212 @@
+{
+    "groups": [
+        {
+            "displayName": "Packages",
+            "id": "Packages",
+            "values": [
+                {
+                    "$checked": true,
+                    "$disabled": true,
+                    "$visible": true,
+                    "description": "Game Scene for the Unreal Integration",
+                    "displayName": "Wwise Demo Game in Unreal",
+                    "eulaIds": [
+                        "Wwise"
+                    ],
+                    "id": "UnrealDemoGame",
+                    "license": {
+                        "platform": "Windows"
+                    }
+                }
+            ]
+        },
+        {
+            "$visible": false,
+            "displayName": "Deployment Platforms",
+            "id": "DeploymentPlatforms",
+            "values": [
+                {
+                    "$checked": true,
+                    "displayName": "Unreal Engine 5.7",
+                    "eulaIds": [],
+                    "id": "UE57"
+                }
+            ]
+        }
+    ],
+    "description": "The <b>Wwise Demo Game</b> provides integrated Wwise and Unreal projects that showcase a number of Wwise features in the context of an Unreal game. Use the Wwise Demo Game to see functional demonstrations of RTPCs, ambient sounds, reverb, and more. Test the Demo Game features, and use it as a sandbox environment to experiment before implementing Wwise features in your own game.",
+    "documentation": [],
+    "eulas": [
+        {
+            "displayName": "Wwise",
+            "fileName": "Eula.txt",
+            "id": "Wwise"
+        }
+    ],
+    "files": [
+        {
+            "documentationFiles": [],
+            "groups": [
+                {
+                    "groupId": "Packages",
+                    "groupValueId": "UnrealDemoGame"
+                },
+                {
+                    "groupId": "DeploymentPlatforms",
+                    "groupValueId": "UE57"
+                }
+            ],
+            "id": "UnrealDemoGame.5.7.tar.xz",
+            "licenses": [],
+            "name": "UnrealDemoGame.5.7.tar.xz",
+            "sha1": "979c07a591c43467f2552aaf2efb2a441e8b84a7",
+            "size": 504158188,
+            "sourceName": "UnrealDemoGame.5.7.tar.xz",
+            "uncompressedSize": 1965644800
+        },
+        {
+            "documentationFiles": [
+                {
+                    "displayName": "",
+                    "path": "\\WwiseDemoGame\\Wwise_UE_Integration_en.chm"
+                },
+                {
+                    "displayName": "",
+                    "path": "\\WwiseDemoGame\\Wwise_UE_Integration_ja.chm"
+                },
+                {
+                    "displayName": "",
+                    "path": "\\WwiseDemoGame\\Wwise_UE_Integration_ko.chm"
+                },
+                {
+                    "displayName": "",
+                    "path": "\\WwiseDemoGame\\Wwise_UE_Integration_zh.chm"
+                }
+            ],
+            "groups": [
+                {
+                    "groupId": "Packages",
+                    "groupValueId": "UnrealDemoGame"
+                }
+            ],
+            "id": "UnrealDemoGameDocumentation.tar.xz",
+            "licenses": [],
+            "name": "UnrealDemoGameDocumentation.tar.xz",
+            "sha1": "49ab56603a163d518d92e9d29eeac66f0d01a671",
+            "size": 86896004,
+            "sourceName": "UnrealDemoGameDocumentation.tar.xz",
+            "uncompressedSize": 87009280
+        }
+    ],
+    "id": "unreal-demo-game.2025_1_8_4342",
+    "image": "https://media.gowwise.com/images/samples/unreal-demo-game.png",
+    "labels": [],
+    "launcher": {
+        "minimumRequiredVersion": {
+            "build": 0,
+            "major": 1,
+            "minor": "0",
+            "year": 2025
+        }
+    },
+    "links": [],
+    "name": "Wwise Demo Game in Unreal",
+    "productDependentData": {
+        "projectPaths": {
+            "unreal": "WwiseDemoGame/WwiseDemoGame.uproject",
+            "wwise": "WwiseDemoGame/Wwise Project/WwiseDemoGame.wproj"
+        },
+        "targetWwiseVersion": {
+            "build": 9170,
+            "major": 1,
+            "minor": 8,
+            "nickname": "",
+            "year": 2025
+        }
+    },
+    "redistributables": [],
+    "requirements": [
+        {
+            "applicable": true,
+            "data": {
+                "bundleId": "wwise.2025_1_8_9170",
+                "children": [
+                    "reflect"
+                ],
+                "groups": [
+                    {
+                        "groupId": "Packages",
+                        "groupValueId": "Authoring_Windows_x64_Release"
+                    },
+                    {
+                        "groupId": "Packages",
+                        "groupValueId": "SDK"
+                    },
+                    {
+                        "groupId": "DeploymentPlatforms",
+                        "groupValueId": "Windows_vc170"
+                    }
+                ],
+                "productType": "wwise",
+                "version": "2025.1.8.9170"
+            },
+            "description": "Wwise will let you open the Wwise project distributed as part of this package.",
+            "execution": "preInstall",
+            "id": "wwise.2025_1_8_9170",
+            "mandatory": true,
+            "name": "Wwise",
+            "type": "akProduct",
+            "version": "2025.1.8.9170"
+        },
+        {
+            "actions": [
+                {
+                    "data": {
+                        "displayName": "Get Unreal",
+                        "url": "https://www.unrealengine.com/download",
+                        "version": "5.7"
+                    },
+                    "type": "manualInstall"
+                }
+            ],
+            "applicable": true,
+            "conditions": [
+                {
+                    "data": {
+                        "version": "5.7"
+                    },
+                    "type": "unrealInstalled"
+                }
+            ],
+            "data": {
+                "manual": true
+            },
+            "description": "The Unreal editor will let you modify and build the Unreal source project, distributed as part of this package.",
+            "execution": "preInstall",
+            "id": "unreal",
+            "mandatory": true,
+            "name": "Unreal",
+            "type": "extSoft",
+            "version": "1"
+        }
+    ],
+    "tag": "unreal-demo-game",
+    "type": "sample",
+    "vendor": "Audiokinetic",
+    "version": {
+        "nickname": "",
+        "build": 4342,
+        "major": 1,
+        "minor": 8,
+        "year": 2025
+    },
+    "$checked": null,
+    "$unlocked": null,
+    "$visible": null,
+    "$disabled": null,
+    "applicable": null,
+    "$message": null,
+    "initialPublishDate": 1747753320000,
+    "$sortGroupIndex": 6,
+    "children": []
+}

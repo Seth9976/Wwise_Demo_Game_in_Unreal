@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{8E2739C7-7609-45D2-A3E5-BE1F6145D111}" SchemaVersion="133">
+	<Modulators>
+		<WorkUnit Name="Default Work Unit" ID="{8E2739C7-7609-45D2-A3E5-BE1F6145D111}" PersistMode="Standalone">
+			<ChildrenList>
+				<ModulatorLfo Name="New Modulator LFO" ID="{64A612A9-6367-4FB6-8DD6-CD50D5FE5FF9}" ShortID="126887145">
+					<PropertyList>
+						<Property Name="LfoFrequency" Type="Real64" Value="975.7"/>
+					</PropertyList>
+				</ModulatorLfo>
+			</ChildrenList>
+		</WorkUnit>
+	</Modulators>
+</WwiseDocument>

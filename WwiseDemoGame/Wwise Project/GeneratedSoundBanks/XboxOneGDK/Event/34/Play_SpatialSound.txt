@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3442677895	Play_SpatialSound			\Default Work Unit\Play_SpatialSound	
+

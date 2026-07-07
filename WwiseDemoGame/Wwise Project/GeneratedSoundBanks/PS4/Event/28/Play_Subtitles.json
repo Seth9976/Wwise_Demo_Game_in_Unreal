@@ -1,0 +1,50 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "PS4",
+  "BasePlatform": "PS4",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2876755761",
+    "Type": "Event",
+    "GUID": "{DD960146-ABF9-4E79-A544-AB139DB2B649}",
+    "Language": "SFX",
+    "Hash": "{031E6CD8-D388-0026-93E5-CD70D3501C07}",
+    "ObjectPath": "Play_Subtitles",
+    "ShortName": "Play_Subtitles",
+    "Path": "Event/28/Play_Subtitles.bnk",
+    "Media": [
+     {
+      "Id": "359639140",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "Marker_Test_001.wav",
+      "Path": "Media/35/359639140.wem",
+      "CachePath": "DB/{DBD17D84-4F11-E329-0F93-60F8F72FEC95}.wem",
+      "PrefetchSize": "19648",
+      "ContainsPrefetch": "true"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2876755761",
+      "Name": "Play_Subtitles",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Subtitles",
+      "GUID": "{DD960146-ABF9-4E79-A544-AB139DB2B649}",
+      "DurationType": "OneShot",
+      "DurationMin": "9.768979",
+      "DurationMax": "9.768979",
+      "MediaRefs": [
+       {
+        "Id": "359639140"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{1FB97A62-CFC9-E455-C6A9-93EA6C71D818}"
+ }
+}

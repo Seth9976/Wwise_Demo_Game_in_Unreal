@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{5F6E5531-2B92-41CC-924F-077AFCFD1453}" SchemaVersion="133">
+	<Conversions>
+		<WorkUnit Name="Default Work Unit" ID="{5F6E5531-2B92-41CC-924F-077AFCFD1453}" PersistMode="Standalone">
+			<ChildrenList>
+				<Conversion Name="ExternalSource" ID="{B66D2F5D-DB07-4B2E-9F95-C607BB86E4EA}">
+					<PropertyList>
+						<Property Name="Channels" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">4</Value>
+								<Value Platform="Linux">4</Value>
+								<Value Platform="PS4">4</Value>
+								<Value Platform="Switch2">4</Value>
+								<Value Platform="PS5">4</Value>
+								<Value Platform="tvOS">4</Value>
+								<Value Platform="Mac">4</Value>
+								<Value Platform="XboxOneGDK">4</Value>
+								<Value Platform="Windows">4</Value>
+								<Value Platform="Switch">4</Value>
+								<Value Platform="XboxSeriesX">4</Value>
+								<Value Platform="Android">4</Value>
+							</ValueList>
+						</Property>
+						<Property Name="LRMix" Type="Real64">
+							<ValueList>
+								<Value Platform="iOS">0</Value>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="PS4">0</Value>
+								<Value Platform="Switch2">0</Value>
+								<Value Platform="PS5">0</Value>
+								<Value Platform="tvOS">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="XboxOneGDK">0</Value>
+								<Value Platform="Windows">0</Value>
+								<Value Platform="Switch">0</Value>
+								<Value Platform="XboxSeriesX">0</Value>
+								<Value Platform="Android">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">48000</Value>
+								<Value Platform="Linux">48000</Value>
+								<Value Platform="PS4">48000</Value>
+								<Value Platform="Switch2">48000</Value>
+								<Value Platform="PS5">48000</Value>
+								<Value Platform="tvOS">48000</Value>
+								<Value Platform="Mac">48000</Value>
+								<Value Platform="XboxOneGDK">48000</Value>
+								<Value Platform="Windows">48000</Value>
+								<Value Platform="Switch">48000</Value>
+								<Value Platform="XboxSeriesX">48000</Value>
+								<Value Platform="Android">48000</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MinSampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">0</Value>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="PS4">0</Value>
+								<Value Platform="Switch2">0</Value>
+								<Value Platform="PS5">0</Value>
+								<Value Platform="tvOS">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="XboxOneGDK">0</Value>
+								<Value Platform="Windows">0</Value>
+								<Value Platform="Switch">0</Value>
+								<Value Platform="XboxSeriesX">0</Value>
+								<Value Platform="Android">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="RemoveDCOffset" Type="bool">
+							<ValueList>
+								<Value>False</Value>
+							</ValueList>
+						</Property>
+						<Property Name="SampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">0</Value>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="PS4">0</Value>
+								<Value Platform="Switch2">0</Value>
+								<Value Platform="PS5">0</Value>
+								<Value Platform="tvOS">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="XboxOneGDK">0</Value>
+								<Value Platform="Windows">0</Value>
+								<Value Platform="Switch">0</Value>
+								<Value Platform="XboxSeriesX">0</Value>
+								<Value Platform="Android">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="UseDither" Type="bool">
+							<ValueList>
+								<Value>False</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ConversionPluginInfoList>
+						<ConversionPluginInfo Platform="iOS">
+							<ConversionPlugin Name="" ID="{D1D2C860-D588-4F5B-944C-311D5FE57312}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Linux">
+							<ConversionPlugin Name="" ID="{48C22461-94CC-427B-9115-F1748790CD1C}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="PS4">
+							<ConversionPlugin Name="" ID="{BF1DA9A2-DC13-4FA1-A151-260E8AFBE202}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Switch2">
+							<ConversionPlugin Name="" ID="{835D831C-DD4A-419D-A3D2-F306081CECC9}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="PS5">
+							<ConversionPlugin Name="" ID="{B939E1FD-5E5D-418A-8D83-2DB8723D5A8B}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="tvOS">
+							<ConversionPlugin Name="" ID="{BD7D7944-A566-4D85-B60F-9F1198657DFC}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Mac">
+							<ConversionPlugin Name="" ID="{907600EB-96C5-4BFE-A94E-BE50152FA206}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="XboxOneGDK">
+							<ConversionPlugin Name="" ID="{F5A91FDF-55AB-4E6A-A4ED-709D3047A4B6}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Windows">
+							<ConversionPlugin Name="" ID="{C05E09DB-69DD-4B06-9C66-B86FEE2E04EF}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Switch">
+							<ConversionPlugin Name="" ID="{D5DFC7A7-B978-4A48-BAD3-75EA874192B2}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="XboxSeriesX">
+							<ConversionPlugin Name="" ID="{87D1FC72-3A8B-428D-B1E1-7E750771DF0E}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Android">
+							<ConversionPlugin Name="" ID="{B987F3DB-A7D5-4B77-B414-5FEA786A5602}" PluginName="ADPCM" CompanyID="0" PluginID="2"/>
+						</ConversionPluginInfo>
+					</ConversionPluginInfoList>
+				</Conversion>
+				<Conversion Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}">
+					<PropertyList>
+						<Property Name="Channels" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">4</Value>
+								<Value Platform="Linux">4</Value>
+								<Value Platform="PS4">4</Value>
+								<Value Platform="Switch2">4</Value>
+								<Value Platform="PS5">4</Value>
+								<Value Platform="tvOS">4</Value>
+								<Value Platform="Mac">4</Value>
+								<Value Platform="XboxOneGDK">4</Value>
+								<Value Platform="Windows">4</Value>
+								<Value Platform="Switch">4</Value>
+								<Value Platform="XboxSeriesX">4</Value>
+								<Value Platform="Android">4</Value>
+							</ValueList>
+						</Property>
+						<Property Name="LRMix" Type="Real64">
+							<ValueList>
+								<Value Platform="iOS">0</Value>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="PS4">0</Value>
+								<Value Platform="Switch2">0</Value>
+								<Value Platform="PS5">0</Value>
+								<Value Platform="tvOS">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="XboxOneGDK">0</Value>
+								<Value Platform="Windows">0</Value>
+								<Value Platform="Switch">0</Value>
+								<Value Platform="XboxSeriesX">0</Value>
+								<Value Platform="Android">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">48000</Value>
+								<Value Platform="Linux">48000</Value>
+								<Value Platform="PS4">48000</Value>
+								<Value Platform="Switch2">48000</Value>
+								<Value Platform="PS5">48000</Value>
+								<Value Platform="tvOS">48000</Value>
+								<Value Platform="Mac">48000</Value>
+								<Value Platform="XboxOneGDK">48000</Value>
+								<Value Platform="Windows">48000</Value>
+								<Value Platform="Switch">48000</Value>
+								<Value Platform="XboxSeriesX">48000</Value>
+								<Value Platform="Android">48000</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MinSampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">0</Value>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="PS4">0</Value>
+								<Value Platform="Switch2">0</Value>
+								<Value Platform="PS5">0</Value>
+								<Value Platform="tvOS">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="XboxOneGDK">0</Value>
+								<Value Platform="Windows">0</Value>
+								<Value Platform="Switch">0</Value>
+								<Value Platform="XboxSeriesX">0</Value>
+								<Value Platform="Android">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="RemoveDCOffset" Type="bool">
+							<ValueList>
+								<Value>False</Value>
+							</ValueList>
+						</Property>
+						<Property Name="SampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="iOS">0</Value>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="PS4">0</Value>
+								<Value Platform="Switch2">0</Value>
+								<Value Platform="PS5">0</Value>
+								<Value Platform="tvOS">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="XboxOneGDK">0</Value>
+								<Value Platform="Windows">0</Value>
+								<Value Platform="Switch">0</Value>
+								<Value Platform="XboxSeriesX">0</Value>
+								<Value Platform="Android">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="UseDither" Type="bool">
+							<ValueList>
+								<Value>False</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ConversionPluginInfoList>
+						<ConversionPluginInfo Platform="iOS">
+							<ConversionPlugin Name="" ID="{CBDF3906-8937-4A49-8F8B-7728FF4B1B37}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Linux">
+							<ConversionPlugin Name="" ID="{90B262DE-64DD-4487-9401-3040DB9F973F}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="PS4">
+							<ConversionPlugin Name="" ID="{EDE85E6D-CCB0-4172-9CCC-2B1DCA82BF39}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Switch2">
+							<ConversionPlugin Name="" ID="{9BC19B5A-462D-4F78-9ED9-0A8A74B3EA78}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="PS5">
+							<ConversionPlugin Name="" ID="{EB3EDB9C-71D4-4240-A6D6-C9E51A07548E}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="tvOS">
+							<ConversionPlugin Name="" ID="{704613A7-61A3-44EF-BD78-2EB4AEE2F7C2}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Mac">
+							<ConversionPlugin Name="" ID="{70D9A8C4-FAD1-4D2B-B8D6-33393A5A43AA}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="XboxOneGDK">
+							<ConversionPlugin Name="" ID="{60F04537-F8DA-41CE-B357-D8A8D0B43E22}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Windows">
+							<ConversionPlugin Name="" ID="{598FB1C8-0E56-48FE-A4A0-44F41C631D8B}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Switch">
+							<ConversionPlugin Name="" ID="{5767A767-8AC0-4ADD-9E53-B1E3A040BF61}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="XboxSeriesX">
+							<ConversionPlugin Name="" ID="{298EB6BB-ACD4-4EB6-BF94-0C174DE8F645}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Android">
+							<ConversionPlugin Name="" ID="{C3A5CF0A-3AA2-43D9-8897-6558217CE32F}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+					</ConversionPluginInfoList>
+				</Conversion>
+			</ChildrenList>
+		</WorkUnit>
+	</Conversions>
+</WwiseDocument>

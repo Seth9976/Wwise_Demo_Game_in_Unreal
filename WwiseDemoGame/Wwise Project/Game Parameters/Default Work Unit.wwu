@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}" SchemaVersion="133">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{ED28A4BA-8016-460B-A5EC-0C523E437D24}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Velocity" ID="{4121A75D-1F40-4811-83FF-DBB83223FB83}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1200"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="DrumKitModulation" ID="{D8D07A44-750C-43F3-BEE4-7C5B0EB9B539}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Decay" ID="{FEB30C2F-EAF1-4642-8827-74964E7066F7}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="10"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="PreDelay" ID="{BDCEC39D-FCA8-40DF-B620-A3BBDA354F92}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1000"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="HFDamping" ID="{45E27E09-93E1-453E-8DB7-4A5703C5EEF6}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1"/>
+						<Property Name="Min" Type="Real64" Value="-1"/>
+					</PropertyList>
+				</GameParameter>
+				<Folder Name="RTPC" ID="{50837995-3675-4723-94E5-F3EA4E82D88B}" ShortID="679328930">
+					<ChildrenList>
+						<WorkUnit Name="Niagara" ID="{77B599FB-8228-4EFD-86AD-2F9F3DFFCAB9}" PersistMode="Reference"/>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

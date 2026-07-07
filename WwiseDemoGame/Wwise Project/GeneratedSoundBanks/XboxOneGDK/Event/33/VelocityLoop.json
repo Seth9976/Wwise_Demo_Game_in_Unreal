@@ -1,0 +1,57 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxOneGDK",
+  "BasePlatform": "XboxOne",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3368745218",
+    "Type": "Event",
+    "GUID": "{3ADB6863-845F-4593-BD67-3C2B5156EA78}",
+    "Language": "SFX",
+    "Hash": "{0CA0234F-13A1-28CF-75BC-866CC803C952}",
+    "ObjectPath": "VelocityLoop",
+    "ShortName": "VelocityLoop",
+    "Path": "Event/33/VelocityLoop.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "778067245",
+       "Name": "Wwise Tone Generator",
+       "ObjectPath": "\\Containers\\RTPCDemo\\VelocityLoop\\Wwise Tone Generator",
+       "GUID": "{2C3303C9-E283-4E2F-A2CA-0468DC280038}",
+       "LibName": "Wwise Tone Generator",
+       "LibId": "6684674"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "3368745218",
+      "Name": "VelocityLoop",
+      "ObjectPath": "\\Events\\Default Work Unit\\VelocityLoop",
+      "GUID": "{3ADB6863-845F-4593-BD67-3C2B5156EA78}",
+      "DurationType": "Infinite",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "778067245"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "3519441192",
+      "Name": "Velocity",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Velocity",
+      "GUID": "{4121A75D-1F40-4811-83FF-DBB83223FB83}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{DDB07CA4-16DF-E5CF-F88F-9FDE494B827C}"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "tvOS",
+  "BasePlatform": "iOS",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2598391116",
+    "Type": "Event",
+    "GUID": "{8F020310-C571-4652-98B8-E51136BF4C90}",
+    "Language": "SFX",
+    "Hash": "{89538601-E082-AE02-86F9-FD3DC563A597}",
+    "ObjectPath": "AmbientNoise_Spatialized",
+    "ShortName": "AmbientNoise_Spatialized",
+    "Path": "Event/25/AmbientNoise_Spatialized.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "576328449",
+       "Name": "SAW FIFTH",
+       "ObjectPath": "\\Containers\\AmbientDemo\\AmbientNoise_Spatialized\\SAW FIFTH",
+       "GUID": "{82234EEC-A298-413A-9FFC-8C3547B8649E}",
+       "LibName": "Wwise Synth One",
+       "LibId": "9699330"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "2598391116",
+      "Name": "AmbientNoise_Spatialized",
+      "ObjectPath": "\\Events\\Default Work Unit\\AmbientNoise_Spatialized",
+      "GUID": "{8F020310-C571-4652-98B8-E51136BF4C90}",
+      "MaxAttenuation": "1500",
+      "DurationType": "Infinite",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "576328449"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": []
+   }
+  ],
+  "FileHash": "{D1468DD5-940D-E0A3-EFCC-7D72D56DDC4B}"
+ }
+}

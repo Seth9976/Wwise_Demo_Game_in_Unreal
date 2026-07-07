@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{ED0B21DF-CC39-4C53-B597-440B9D08CA45}" SchemaVersion="133">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{ED0B21DF-CC39-4C53-B597-440B9D08CA45}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Frequency" ID="{EEBAA75B-9E94-4EAF-A9DD-4F38ED4D5C8D}">
+					<ChildrenList>
+						<Switch Name="Low" ID="{7690228D-2131-4E18-BF05-6B16F5105B92}"/>
+						<Switch Name="High" ID="{8804A8FD-746F-4F88-A8B8-C1E2E9F3AB8F}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Footstep_Material" ID="{0A84A0CB-14D0-4037-9175-C4FC837E4AC0}">
+					<ChildrenList>
+						<Switch Name="Dirt" ID="{1FEA8C19-17A8-45AB-A64C-14FCB3ADE183}"/>
+						<Switch Name="Grass" ID="{8B559B6F-5AA6-43C4-9A90-FE557D115A41}"/>
+						<Switch Name="Gravel" ID="{07953937-3387-4EB3-82B8-E08DA23A0188}"/>
+						<Switch Name="MetalSheet" ID="{5CEEEE6C-E39A-4667-BEFB-E2044ECE82FB}"/>
+						<Switch Name="Wood" ID="{74F317E9-F85A-4EEA-A15C-9FBFF35C0AC5}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Character_Type" ID="{6FB99E68-2844-4FF1-BDF7-DDACBC8C849F}">
+					<ChildrenList>
+						<Switch Name="Human" ID="{59F60F2F-4E3D-443F-A89E-2ABE34E666E5}"/>
+						<Switch Name="Robot" ID="{9B3E427D-0633-4BC9-B1ED-E5B4447D0523}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

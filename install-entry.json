@@ -1,0 +1,48 @@
+{
+    "bundle": {
+        "id": "unreal-demo-game.2025_1_8_4342",
+        "type": "wwise",
+        "name": "",
+        "tag": "",
+        "description": "",
+        "vendor": "",
+        "version": {
+            "year": 2025,
+            "major": 1,
+            "minor": "8",
+            "build": 4342
+        },
+        "labels": [],
+        "links": [],
+        "productDependentData": {},
+        "documentation": [],
+        "image": "",
+        "redistributables": [],
+        "eulas": [],
+        "groups": [],
+        "files": []
+    },
+    "targetDir": "E:\\Wwise_Demo_Game_in_Unreal_2025.1.8.4342",
+    "installType": "normal",
+    "installed": {
+        "groups": [
+            {
+                "id": "Packages",
+                "valueId": "UnrealDemoGame"
+            },
+            {
+                "id": "DeploymentPlatforms",
+                "valueId": "UE57"
+            }
+        ],
+        "files": [
+            "UnrealDemoGame.5.7.tar.xz",
+            "UnrealDemoGameDocumentation.tar.xz"
+        ],
+        "date": 1783399318242
+    },
+    "children": [],
+    "unpackedFiles": [
+        "images\\unreal-demo-game.2025_1_8_4342.png"
+    ]
+}

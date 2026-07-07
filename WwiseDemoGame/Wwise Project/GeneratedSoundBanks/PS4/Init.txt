@@ -1,0 +1,34 @@
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	194404061	PreDelay			\Default Work Unit\PreDelay	
+	1299678381	Decay			\Default Work Unit\Decay	
+	2947715227	HFDamping			\Default Work Unit\HFDamping	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	187046019	LargeRoom			\Default Work Unit\Main Audio Bus\LargeRoom	
+	243379636	Reflect			\Default Work Unit\Main Audio Bus\Reflect	
+	348963605	Reverb			\Default Work Unit\Main Audio Bus\Reverb	
+	1591283508	DefaultReverb			\Default Work Unit\Main Audio Bus\DefaultReverb	
+	2933838247	SmallRoom			\Default Work Unit\Main Audio Bus\SmallRoom	
+	4056223263	Tremolo			\Default Work Unit\Main Audio Bus\Tremolo	
+
+Effect plug-ins	ID	Name	Type				Notes
+	676782335	Space_Garage (Custom)	Wwise RoomVerb			
+	1008318817	Wwise_RoomVerb_(Custom)	Wwise RoomVerb			
+	1008723532	Rhythmic_Talk (Define custom)	Wwise Tremolo			
+	1040677592	Wwise_Reflect_(Custom)	Wwise Reflect			
+	1958819083	SpatialAudio_Room_Medium	Wwise RoomVerb			When using RoomVerb with Spatial Audio rooms, we generatlly want to disable both early reflections (they wil be handled by Reflect) and the dry output (it is handled by the direct path)
+	2120793899	SpatialAudio_Room_Small	Wwise RoomVerb			When using RoomVerb with Spatial Audio rooms, we generatlly want to disable both early reflections (they wil be handled by Reflect) and the dry output (it is handled by the direct path)
+	2589936646	TestVolumeMeter	Wwise Meter			
+
+Audio Devices	ID	Name	Type				Notes
+	530303819	Communication	Communication			
+	697649671	DVR	DVR Bypass			
+	1334442663	Controller_Speaker	Controller Speaker			
+	2317455096	No_Output	No Output			
+	2396789687	Auxiliary	Auxiliary			
+	2868300805	Controller_Headphones	Controller Headphones			
+	3859886410	System	System			
+
